@@ -1,0 +1,1 @@
+This is a website created for Career Guidenace and Mental Health tracking for students in their 10th and 12th grades. This was created to aid students in choosing a career path effectively while keeping their mental health and ineterests in mind.
