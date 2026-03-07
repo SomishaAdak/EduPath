@@ -1,98 +1,107 @@
-# 🎓 EduPath – Career & Mental Health Guidance Platform
+# EduPath — Career Guidance & Mental Health Tracking for Students
 
-EduPath is a web-based platform designed to help **10th and 12th grade students** make informed career decisions while also keeping track of their **mental well-being**.
+EduPath is a lightweight web application that helps **10th and 12th grade students explore career paths while monitoring their mental well-being**. The platform combines career awareness with basic mental health tracking so students can make decisions aligned with their **interests, stress levels, and personal goals**.
 
-Students often face confusion and pressure while selecting a career path. EduPath bridges this gap by combining **career guidance tools with mental health awareness**, helping students choose paths aligned with their **interests, abilities, and emotional state**.
-
-🌐 **Live Application:**
+🔗 **Live Demo:**
 https://edupath-career-and-mental-health-guidance.streamlit.app/
 
 ---
 
-# 📌 Problem Statement
+## Overview
 
-Students at the secondary and higher secondary levels frequently struggle with:
+Choosing a career stream after 10th or 12th grade is often confusing and stressful for students. Most existing solutions focus only on career suggestions while ignoring the **mental and emotional pressure students face during this stage**.
 
-* Lack of clarity about career options
-* External pressure from family or society
-* Ignoring mental health while focusing only on academics
-* Limited access to structured career guidance
+EduPath addresses this gap by providing:
 
-EduPath aims to provide a **simple digital solution** that supports both **career exploration and mental health tracking**.
+* A **simple career exploration interface**
+* A **mental health tracking system**
+* A **feedback mechanism for continuous improvement**
 
----
-
-# 🚀 Key Features
-
-### 🎯 Career Guidance
-
-* Helps students explore career paths based on interests
-* Encourages informed decision-making for future studies
-
-### 🧠 Mental Health Tracker
-
-* Allows students to track their emotional well-being
-* Promotes awareness of mental health during academic stress
-
-### 👤 User Management
-
-* Secure user login and registration
-* Stores user interaction data for personalized use
-
-### 💬 Feedback System
-
-* Students can submit feedback about their experience
-* Helps improve the platform continuously
+The goal is to support students in making **more informed and balanced career decisions**.
 
 ---
 
-# 🛠 Tech Stack
+## Features
 
-| Technology          | Purpose                         |
-| ------------------- | ------------------------------- |
-| **Python**          | Core application logic          |
-| **Streamlit**       | Web app interface               |
-| **SQLite**          | Database for users and feedback |
-| **GitHub**          | Version control and hosting     |
-| **Streamlit Cloud** | Application deployment          |
+### Career Guidance
+
+* Provides career exploration options based on student interests
+* Encourages structured thinking while selecting academic streams
+
+### Mental Health Tracking
+
+* Allows students to track their emotional state
+* Helps increase awareness of mental well-being during academic decision making
+
+### User Authentication
+
+* Secure login and registration
+* Stores user data in a local database
+
+### Feedback System
+
+* Allows users to submit feedback about their experience
+* Helps improve future iterations of the platform
 
 ---
 
-# 📂 Project Structure
+## Tech Stack
+
+**Frontend / Interface**
+
+* Streamlit
+
+**Backend**
+
+* Python
+
+**Database**
+
+* SQLite
+
+**Deployment**
+
+* Streamlit Community Cloud
+
+**Version Control**
+
+* GitHub
+
+---
+
+## Project Structure
 
 ```
 EduPath
 │
 ├── edupath.py        # Main Streamlit application
-├── users.db          # Database storing user information
-├── feedback.db       # Database storing feedback
-├── requirements.txt  # Python dependencies
+├── users.db          # User database
+├── feedback.db       # Feedback database
+├── requirements.txt  # Project dependencies
 └── README.md         # Project documentation
 ```
+---
+
+## Limitations
+
+* Uses a **local SQLite database**, which may reset on cloud restarts.
+* The system currently provides **basic guidance rather than AI-driven recommendations**.
+* Mental health tracking is **self-reported and informational**, not diagnostic.
 
 ---
 
-# 📊 Future Improvements
+## Future Improvements
 
 * AI-based career recommendation system
-* Personality and aptitude assessments
-* Data visualization for mental health tracking
-* Integration with professional career counseling resources
-* Cloud database for persistent data storage
+* Personality and aptitude assessment integration
+* Cloud-based database for persistent data storage
+* Analytics dashboard for student insights
+* Expanded career datasets and resources
 
 ---
 
-# 🎯 Target Users
+## Author
 
-* Students in **10th and 12th grades**
-* Students confused about **career direction**
-* Students who want to monitor **mental well-being during academic pressure**
+**Somisha Adak** , **Sancheeta Chavan** , **Vibhuti Patil**
 
----
-
-# 👩‍💻 Author
-
-**Somisha Adak** , **Sancheeta Chavan** , **Vibhuti Patil** 
-
-2nd year B.Tech – Information Technology
-
+2nd B.Tech – Information Technology
